@@ -21,7 +21,7 @@ $ wget https://github.com/pengcheng789/boring-framework/releases/download/v1.0.1
 
 * Extract the jar files to `${HOME}/.m2/repository`.
 ```
-$ tar -zxvf boring-framework-1.0.0.tar.gz -C ~/.m2/repository
+$ tar -zxvf boring-framework-1.0.1.tar.gz -C ~/.m2/repository
 ```
 
 * It's OK!
