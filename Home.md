@@ -2,7 +2,7 @@ Boring Framework is the original web framework built on the Servlet Api. The nam
 
 # Latest Release
 
-The current latest version is [v1.0.1](https://github.com/pengcheng789/boring-framework/releases/tag/v1.0.1).
+The current latest version is [v1.1.0](https://github.com/pengcheng789/boring-framework/releases/tag/v1.1.0).
 
 # Example
 
@@ -16,12 +16,12 @@ There are two resources of Boring Framework -- [source code](https://github.com/
 
 * Open terminal and type the command under below to download jar library. 
 ```
-$ wget https://github.com/pengcheng789/boring-framework/releases/download/v1.0.1/boring-framework-1.0.1.tar.gz
+$ wget https://github.com/pengcheng789/boring-framework/releases/download/v1.1.0/boring-framework-1.1.0.tar.gz
 ```
 
 * Extract the jar files to `${HOME}/.m2/repository`.
 ```
-$ tar -zxvf boring-framework-1.0.1.tar.gz -C ~/.m2/repository
+$ tar -zxvf boring-framework-1.1.0.tar.gz -C ~/.m2/repository
 ```
 
 * It's OK!
@@ -71,7 +71,7 @@ repositories {
 }
 
 dependencies {
-    compile 'top.pengcheng789.java:boring-framework:1.0.1'  // Add Boring Framework dependency.
+    compile 'top.pengcheng789.java:boring-framework:1.1.0'  // Add Boring Framework dependency.
 }
 
 // And then save and exit.
